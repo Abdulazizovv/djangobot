@@ -1,5 +1,6 @@
 from django.core.management.base import BaseCommand
-from bot.loader import bot
+from bot.loader import bot, notify_admin
+from bot import handlers
 
 
 
@@ -10,4 +11,5 @@ class Command(BaseCommand):
         pass
 
 print("Bot ishga tushdi")
+notify_admin()
 bot.infinity_polling()
